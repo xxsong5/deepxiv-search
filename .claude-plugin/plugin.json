@@ -1,0 +1,8 @@
+{
+  "name": "deepxiv-search",
+  "description": "Academic paper search plugin using DeepXiv SDK - enables searching arXiv/PMC papers, paper preview, section reading, trending tracking, and deep research for agentic research workflows",
+  "author": {
+    "name": "BAAI",
+    "email": "contact@rag.ac.cn"
+  }
+}
