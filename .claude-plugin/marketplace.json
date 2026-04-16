@@ -1,0 +1,15 @@
+{
+  "name": "deepxiv-search",
+  "description": "Academic paper search plugin using DeepXiv SDK - enables searching arXiv/PMC papers, paper preview, section reading, trending tracking, and deep research for agentic research workflows",
+  "plugins": [
+    {
+      "name": "deepxiv-search",
+      "description": "Academic paper search plugin using DeepXiv SDK - enables searching arXiv/PMC papers, paper preview, section reading, trending tracking, and deep research for agentic research workflows",
+      "source": "./",
+      "version": "1.0.0",
+      "skills": [
+        "./skills/deepxiv-search"
+      ]
+    }
+  ]
+}
