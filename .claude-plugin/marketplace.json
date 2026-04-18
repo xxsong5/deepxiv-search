@@ -1,5 +1,8 @@
 {
   "name": "deepxiv-search",
+  "owner":{
+     "name": "xuxs"
+  },
   "description": "Academic paper search plugin using DeepXiv SDK - enables searching arXiv/PMC papers, paper preview, section reading, trending tracking, and deep research for agentic research workflows",
   "plugins": [
     {
